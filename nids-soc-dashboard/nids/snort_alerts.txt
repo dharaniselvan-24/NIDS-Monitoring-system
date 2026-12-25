@@ -1,0 +1,11 @@
+[**] ICMP Ping Detected [**]
+[Priority: High]
+192.168.1.10 -> 8.8.8.8
+
+[**] TCP Traffic Detected [**]
+[Priority: Medium]
+127.0.0.1 -> localhost
+
+[**] Port Scan Attack Detected [**]
+[Priority: Critical]
+192.168.1.55 -> localhost

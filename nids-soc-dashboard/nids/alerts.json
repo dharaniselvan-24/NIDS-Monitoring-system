@@ -1,0 +1,26 @@
+[
+  {
+    "time": "10:15 AM",
+    "type": "Port Scan",
+    "ip": "192.168.1.25",
+    "severity": "High"
+  },
+  {
+    "time": "10:30 AM",
+    "type": "Malware Traffic",
+    "ip": "192.168.1.50",
+    "severity": "Critical"
+  },
+  {
+    "time": "11:00 AM",
+    "type": "Unauthorized Access",
+    "ip": "192.168.1.77",
+    "severity": "Medium"
+  },
+  {
+  "time": "12:45 PM",
+  "type": "DDoS Attack",
+  "ip": "192.168.1.200",
+  "severity": "Critical"
+}
+]
